@@ -16,7 +16,6 @@
   position: relative;
 }
 
-.home__title,
 .home__subtitle {
   animation: fadeInUp 1s ease;
 }
