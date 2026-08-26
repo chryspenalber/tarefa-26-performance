@@ -1,6 +1,6 @@
 /* Seção Home (Banner) */
 .home {
-  background: url("../img/banner.jpg") center/cover no-repeat;
+  background: url("../img/banner.webp") center/cover no-repeat;
   height: 100vh;
   position: relative;
 }
